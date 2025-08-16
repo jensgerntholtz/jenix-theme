@@ -1,0 +1,21 @@
+{
+  "name": "jenix-oled",
+  "displayName": "jenix-oled",
+  "description": "Color theme on black, designed for displays powered by self-emissive pixels.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Jenix OLED",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Jenix OLED-color-theme.json"
+      }
+    ]
+  }
+}
